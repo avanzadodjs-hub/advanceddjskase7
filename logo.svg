@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="480" viewBox="0 0 1800 480">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff007f"/>
+      <stop offset="35%" stop-color="#ff7a00"/>
+      <stop offset="65%" stop-color="#00e1ff"/>
+      <stop offset="100%" stop-color="#00ff85"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" fill="none"/>
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle"
+        font-family="Poppins, Segoe UI, Arial" font-size="190" font-weight="800"
+        fill="url(#g)" filter="url(#glow)">AdvancedDJs</text>
+  <text x="50%" y="80%" dominant-baseline="middle" text-anchor="middle"
+        font-family="Poppins, Segoe UI, Arial" font-size="36" fill="#ffffff" opacity="0.95">
+        Donde la música y el estilo se encuentran
+  </text>
+</svg>
